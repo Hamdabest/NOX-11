@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c1lwhcfsxvhyf"]
+
+[ext_resource type="AudioStream" uid="uid://cab7m4ckj0l4p" path="res://Sprites/Untitled song (Dec 14%2C 2026 12%3A03 AM).mp3" id="1_ua7c2"]
+
+[node name="Song" type="Node2D" unique_id=2078651102]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=315188436]
+stream = ExtResource("1_ua7c2")

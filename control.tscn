@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://dhwxf5yr00f3f"]
+
+[ext_resource type="FontFile" uid="uid://bxx8oftlr7i5p" path="res://Fonts/astro.ttf" id="2_ee4bf"]
+[ext_resource type="FontFile" uid="uid://2mw2xhqgexg2" path="res://Fonts/Robotica.ttf" id="3_kbped"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n1rux"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="Control" type="Control" unique_id=853200603]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=655416292]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_n1rux")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1617941692]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1447881210]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer" unique_id=751411526]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ee4bf")
+theme_override_font_sizes/font_size = 38
+text = "Mission Complete"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer" unique_id=542345749]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_fonts/font = ExtResource("3_kbped")
+theme_override_font_sizes/font_size = 24
+text = "Well Done Completing the game!
+
+ CREDITS:
+
+Team Leader -- Hamish        Chief Art -- Maxim
+Chief Coder -- Hamish          Cheif Game Designer -- Hamish
+Character Design -- Big J     SFX -- Maxim
+Enemy Design -- Big J          Level Design -- Maxim
+Level Layout -- Hamish        Head of Story -- Big J
+Concepter -- Big J
+Someone who contributed nothing and wanted to be in this -- Ricky
+
+Fonts from DaFont:
+Android
+Astro
+Robotica
+
+SFX from Pixabay
+
+Used Adobe sadly
+
+Hope You are a happy chappy, i'm very sorry for Big J. We will do better we promise. :,("

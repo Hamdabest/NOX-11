@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://nd7ny5xxaido"]
+
+[ext_resource type="Shader" uid="uid://bdna6r3i2w50e" path="res://charactershader.gdshader" id="1_2hdno"]
+
+[resource]
+shader = ExtResource("1_2hdno")
+shader_parameter/flash = false
